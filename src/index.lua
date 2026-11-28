@@ -1,0 +1,2 @@
+-- link-pool — minimal Lua helper module
+-- Author: @azure9realm
